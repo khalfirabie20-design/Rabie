@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renault Express 2022</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Renault Express 2022</h1>
+        <p class="subtitle">Véhicule utilitaire compact</p>
+        
+        <div class="car-container">
+            <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+                <!-- Ombre de la voiture -->
+                <ellipse cx="400" cy="360" rx="280" ry="30" fill="rgba(0,0,0,0.2)"/>
+                
+                <!-- Corps principal de la voiture -->
+                <g id="car-body">
+                    <!-- Partie arrière (cargo) -->
+                    <rect x="450" y="200" width="250" height="120" fill="#FFD700" rx="5"/>
+                    
+                    <!-- Partie avant (cabine) -->
+                    <path d="M 200 250 L 250 200 L 450 200 L 450 320 L 200 320 Z" fill="#FFD700"/>
+                    
+                    <!-- Toit cabine -->
+                    <path d="M 250 200 L 300 160 L 420 160 L 450 200 Z" fill="#FFC700"/>
+                    
+                    <!-- Toit cargo -->
+                    <rect x="450" y="180" width="250" height="20" fill="#FFC700" rx="3"/>
+                    
+                    <!-- Ligne de séparation cabine/cargo -->
+                    <line x1="450" y1="200" x2="450" y2="320" stroke="#333" stroke-width="3"/>
+                    
+                    <!-- Pare-brise avant -->
+                    <path d="M 260 205 L 300 170 L 410 170 L 440 205 Z" fill="#87CEEB" opacity="0.7"/>
+                    
+                    <!-- Vitre latérale cabine -->
+                    <path d="M 320 205 L 340 190 L 410 190 L 440 205 L 440 240 L 320 240 Z" fill="#87CEEB" opacity="0.6"/>
+                    
+                    <!-- Vitres cargo -->
+                    <rect x="460" y="210" width="80" height="50" fill="#87CEEB" opacity="0.6" rx="3"/>
+                    <rect x="550" y="210" width="80" height="50" fill="#87CEEB" opacity="0.6" rx="3"/>
+                    <rect x="640" y="210" width="50" height="50" fill="#87CEEB" opacity="0.6" rx="3"/>
+                    
+                    <!-- Porte avant -->
+                    <rect x="320" y="245" width="120" height="75" fill="#FFD700" rx="3"/>
+                    <line x1="380" y1="250" x2="380" y2="315" stroke="#333" stroke-width="2"/>
+                    <circle cx="360" cy="280" r="4" fill="#333"/>
+                    
+                    <!-- Portes arrière -->
+                    <rect x="460" y="265" width="110" height="55" fill="#FFD700" rx="3"/>
+                    <rect x="580" y="265" width="110" height="55" fill="#FFD700" rx="3"/>
+                    <line x1="515" y1="270" x2="515" y2="315" stroke="#333" stroke-width="2"/>
+                    <line x1="635" y1="270" x2="635" y2="315" stroke="#333" stroke-width="2"/>
+                    <circle cx="495" cy="295" r="3" fill="#333"/>
+                    <circle cx="615" cy="295" r="3" fill="#333"/>
+                    
+                    <!-- Capot avant -->
+                    <path d="M 200 250 L 200 280 L 180 290 L 180 260 Z" fill="#FFC700"/>
+                    
+                    <!-- Grille avant -->
+                    <rect x="180" y="260" width="20" height="30" fill="#333" rx="2"/>
+                    <rect x="185" y="265" width="10" height="8" fill="#444"/>
+                    <rect x="185" y="277" width="10" height="8" fill="#444"/>
+                    
+                    <!-- Phare avant -->
+                    <ellipse cx="190" cy="295" rx="12" ry="8" fill="#FFF" stroke="#333" stroke-width="2"/>
+                    
+                    <!-- Feu arrière -->
+                    <rect x="695" y="270" width="8" height="25" fill="#FF0000" rx="2"/>
+                    <rect x="695" y="300" width="8" height="15" fill="#FFA500" rx="2"/>
+                    
+                    <!-- Rétroviseur -->
+                    <rect x="310" y="220" width="15" height="8" fill="#333" rx="2"/>
+                    <line x1="310" y1="224" x2="295" y2="224" stroke="#333" stroke-width="3"/>
+                    
+                    <!-- Bas de caisse -->
+                    <rect x="180" y="320" width="520" height="10" fill="#333" rx="2"/>
+                    
+                    <!-- Pare-chocs avant -->
+                    <rect x="170" y="310" width="30" height="15" fill="#333" rx="3"/>
+                    
+                    <!-- Pare-chocs arrière -->
+                    <rect x="700" y="310" width="10" height="15" fill="#333" rx="3"/>
+                </g>
+                
+                <!-- Roues -->
+                <g id="wheels">
+                    <!-- Roue avant -->
+                    <circle cx="280" cy="330" r="35" fill="#333"/>
+                    <circle cx="280" cy="330" r="25" fill="#555"/>
+                    <circle cx="280" cy="330" r="15" fill="#888"/>
+                    <circle cx="280" cy="330" r="8" fill="#333"/>
+                    <line x1="280" y1="315" x2="280" y2="345" stroke="#333" stroke-width="2"/>
+                    <line x1="265" y1="330" x2="295" y2="330" stroke="#333" stroke-width="2"/>
+                    <line x1="270" y1="320" x2="290" y2="340" stroke="#333" stroke-width="2"/>
+                    <line x1="270" y1="340" x2="290" y2="320" stroke="#333" stroke-width="2"/>
+                    
+                    <!-- Roue arrière -->
+                    <circle cx="630" cy="330" r="35" fill="#333"/>
+                    <circle cx="630" cy="330" r="25" fill="#555"/>
+                    <circle cx="630" cy="330" r="15" fill="#888"/>
+                    <circle cx="630" cy="330" r="8" fill="#333"/>
+                    <line x1="630" y1="315" x2="630" y2="345" stroke="#333" stroke-width="2"/>
+                    <line x1="615" y1="330" x2="645" y2="330" stroke="#333" stroke-width="2"/>
+                    <line x1="620" y1="320" x2="640" y2="340" stroke="#333" stroke-width="2"/>
+                    <line x1="620" y1="340" x2="640" y2="320" stroke="#333" stroke-width="2"/>
+                </g>
+                
+                <!-- Logo Renault (losange) -->
+                <g id="renault-logo">
+                    <path d="M 190 275 L 195 270 L 190 265 L 185 270 Z" fill="#FFD700" stroke="#333" stroke-width="1.5"/>
+                    <path d="M 190 270 L 192.5 270 L 190 267.5 Z" fill="#333"/>
+                </g>
+            </svg>
+        </div>
+        
+        <div class="info-panel">
+            <h2>Caractéristiques</h2>
+            <div class="specs">
+                <div class="spec-item">
+                    <span class="spec-label">Type:</span>
+                    <span class="spec-value">Véhicule utilitaire compact</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Année:</span>
+                    <span class="spec-value">2022</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Volume de chargement:</span>
+                    <span class="spec-value">Jusqu'à 3,3 m³</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Charge utile:</span>
+                    <span class="spec-value">Jusqu'à 650 kg</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Places:</span>
+                    <span class="spec-value">2 ou 3 places</span>
+                </div>
+                <div class="spec-item">
+                    <span class="spec-label">Motorisation:</span>
+                    <span class="spec-value">Essence ou GPL</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="color-selector">
+            <h3>Choisir une couleur</h3>
+            <div class="colors">
+                <button class="color-btn active" data-color="#FFD700" style="background: #FFD700;" title="Jaune"></button>
+                <button class="color-btn" data-color="#FFFFFF" style="background: #FFFFFF; border: 2px solid #ccc;" title="Blanc"></button>
+                <button class="color-btn" data-color="#C0C0C0" style="background: #C0C0C0;" title="Gris"></button>
+                <button class="color-btn" data-color="#000000" style="background: #000000;" title="Noir"></button>
+                <button class="color-btn" data-color="#FF0000" style="background: #FF0000;" title="Rouge"></button>
+                <button class="color-btn" data-color="#0066CC" style="background: #0066CC;" title="Bleu"></button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
